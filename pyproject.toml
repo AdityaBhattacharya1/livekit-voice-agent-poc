@@ -1,0 +1,10 @@
+[project]
+name = "va-poc"
+version = "0.1.0"
+description = "Eximple Freight — multi-agent voice AI POC (LiveKit Agents)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.2.2",
+    "livekit-agents[cartesia,deepgram,google,openai,silero]~=1.4",
+]
